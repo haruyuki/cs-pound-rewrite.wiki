@@ -1,2 +1,0 @@
-# Server Installation
-# Client Installation
